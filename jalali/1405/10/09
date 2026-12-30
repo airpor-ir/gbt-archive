@@ -30,8 +30,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "SJT8668": {
@@ -64,8 +64,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "PRS5430": {
@@ -95,8 +95,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "SHI7337": {
@@ -129,8 +129,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:26+03:30",
@@ -190,8 +190,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "SJT8669": {
@@ -223,8 +223,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "PRS5431": {
@@ -256,8 +256,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": []
     },
     "SHI5573": {
@@ -289,8 +289,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:47+03:30",
+      "gone_at": "2026-12-31T02:26:24+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:26+03:30",
