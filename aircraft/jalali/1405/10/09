@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "SJT8630": {
+      "flight_number": "SJT8630",
+      "registration": "EP-JET",
+      "type": null,
+      "icao24": "7328b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI7337": {
+      "flight_number": "SHI7337",
+      "registration": "EP-FSE",
+      "type": "B733",
+      "icao24": "731a65",
+      "tracked_from": "2026-12-30T16:08:37+03:30",
+      "tracked_to": "2026-12-30T16:53:31+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    }
+  },
+  "departures": {
+    "SJT8631": {
+      "flight_number": "SJT8631",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI5573": {
+      "flight_number": "SHI5573",
+      "registration": "EP-FSE",
+      "type": "B733",
+      "icao24": "731a65",
+      "tracked_from": "2026-12-30T21:21:40+03:30",
+      "tracked_to": "2026-12-30T21:21:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
