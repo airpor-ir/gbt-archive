@@ -42,7 +42,7 @@
         "fa": "تهران"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T15:00:00",
+      "scheduled": "2026-12-31T15:10:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -60,7 +60,17 @@
       "first_seen": "2026-12-30T21:39:26+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:32:17+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T15:00:00",
+              "2026-12-31T15:10:00"
+            ]
+          }
+        }
+      ]
     },
     "RAI7547": {
       "flight_number": "RAI7547",
@@ -139,7 +149,7 @@
         "fa": "مشهد"
       },
       "flight_type": "domestic",
-      "scheduled": "2026-12-31T15:40:00",
+      "scheduled": "2026-12-31T15:50:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -159,7 +169,17 @@
       "first_seen": "2026-12-30T22:38:47+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:32:17+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T15:40:00",
+              "2026-12-31T15:50:00"
+            ]
+          }
+        }
+      ]
     },
     "RAI7515": {
       "flight_number": "RAI7515",
