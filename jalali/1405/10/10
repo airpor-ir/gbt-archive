@@ -712,20 +712,17 @@
       "scheduled": "2026-12-31T19:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
-      },
+      "dispatch_status": null,
       "remark": {
-        "en": "Security Check",
-        "fa": "ورود به سالن بازرسی"
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "4-5",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
@@ -799,6 +796,42 @@
             "check_in_text": [
               "4-5",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:51:40+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              {
+                "en": "Security Check",
+                "fa": "ورود به سالن بازرسی"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "4-5"
             ]
           }
         }
