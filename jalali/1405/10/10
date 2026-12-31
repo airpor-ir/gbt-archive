@@ -144,12 +144,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست14:59 | دریافت بار"
+        "fa": "نشست14:59 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -247,6 +247,31 @@
               {
                 "en": null,
                 "fa": "نشست14:59 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:22:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست14:59 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:59 | پایان دریافت بار"
               }
             ]
           }
@@ -484,7 +509,7 @@
         "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": "4-5",
+      "check_in_text": "4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
@@ -546,6 +571,15 @@
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:22:12+03:30",
+          "changes": {
+            "check_in_text": [
+              "4-5",
+              "4"
             ]
           }
         }
