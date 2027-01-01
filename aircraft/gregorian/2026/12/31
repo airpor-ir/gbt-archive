@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "KRU2553": {
+      "flight_number": "KRU2553",
+      "registration": "EP-MIS",
+      "type": "F100",
+      "icao24": "733533",
+      "tracked_from": "2026-12-31T09:35:43+03:30",
+      "tracked_to": "2026-12-31T09:35:43+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "KRU2552": {
+      "flight_number": "KRU2552",
+      "registration": "EP-MIS",
+      "type": "F100",
+      "icao24": "733533",
+      "tracked_from": "2026-12-31T12:13:23+03:30",
+      "tracked_to": "2026-12-31T12:13:23+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
