@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "PYA2310": {
+      "flight_number": "PYA2310",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "PYA2311": {
+      "flight_number": "PYA2311",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
