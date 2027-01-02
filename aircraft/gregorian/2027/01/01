@@ -13,6 +13,17 @@
     }
   },
   "departures": {
+    "PYA2328": {
+      "flight_number": "PYA2328",
+      "registration": "EP-PUR",
+      "type": "E145",
+      "icao24": "7342b2",
+      "tracked_from": "2027-01-01T17:32:30+03:30",
+      "tracked_to": "2027-01-01T17:32:30+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "PYA2311": {
       "flight_number": "PYA2311",
       "registration": "EP-PUR",
